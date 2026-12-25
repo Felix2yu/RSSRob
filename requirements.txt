@@ -1,6 +1,6 @@
 # Core dependencies
 requests>=2.34.2
-urllib3>=2.8.0
+urllib3>=2.8.1
 lxml>=6.2.1
 cssselect
 feedgen
